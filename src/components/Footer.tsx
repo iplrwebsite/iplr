@@ -70,7 +70,7 @@ const Footer = () => {
               ].map((area) => (
                 <a
                   key={area}
-                  href="#"
+                  href={area === "Textile Waste" ? "/textile-waste" : "#"}
                   className="text-xs sm:text-sm font-body opacity-80 hover:opacity-100 transition-opacity duration-200 hover:underline touch-target"
                 >
                   {area}
