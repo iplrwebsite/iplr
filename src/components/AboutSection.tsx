@@ -23,8 +23,8 @@ const AboutSection = () => {
   const coreTeamMembers = [
     {
       name: "Samaviya Sajjad",
-      title: "Founder & Director",
-      description: "Samaviya Sajjad is a graduate of the University of California, Berkeley, and the founder of the Institute of Policy and Law Reform (IPLR), a consultancy and research institute committed to legal reform, education, and accessibility. Samaviya has an extensive legal background, having worked with institutions such as RIAA Barker Gillette, Lahore Transport Company, and the University of California, Berkeley's Law Clinic. Her work at the clinic included drafting an observation report on the Convention Against Torture, which was later published by the United Nations Human Rights Council. She has also contributed to reports and legal memoranda for UN Peacekeeping Operations, the Department of Field Support, and Political and Legal Affairs at the UN. As a visiting professor at LUMS, she teaches Legal Reasoning. She is also a regular guest on television panels, raising awareness about various legal rights, with a particular focus on environmental law and sustainability. Through IPLR, she spearheads awareness campaigns on environmental issues via social media, training programs, and workshops. Additionally, IPLR has launched a Green Ambassadors Program across 35 schools, appointing a student from each institution to lead efforts in eliminating single-use plastic from their school canteens. This initiative empowers students to take actionable steps toward sustainability and instills long-term environmental responsibility."
+      title: "Founder & Research Director",
+      description: "Samaviya Sajjad is the Founder and Research Director of the Institute of Policy and Law Reform (IPLR), which she founded in 2019. She is an Advocate of the High Court and holds an LL.M. from the University of California, Berkeley. Samaviya has worked with institutions including RIAA Barker Gillette, Lahore Transport Company and UC Berkeley’s Law Clinic, where she contributed to an observation report on the Convention Against Torture submitted to the United Nations Human Rights Council. She has also gained experience at the United Nations in New York, contributing to reports and legal memoranda on peacekeeping and political and legal affairs. She has taught Legal Reasoning as visiting faculty at LUMS and appears regularly on national television to discuss legal rights, environmental law and sustainability. At IPLR, she leads research on environmental governance and textile waste, and runs training programmes, workshops and awareness campaigns, including the Green Ambassadors Program across 35 schools, which empowers students to eliminate single-use plastic from their school canteens."
     },
     {
       name: "Deeya Farukh Niaz",
@@ -112,8 +112,8 @@ const AboutSection = () => {
           </h2>
           <div className="w-24 h-px bg-foreground mx-auto mb-8"></div>
           <p className="text-lg font-body text-muted-foreground leading-relaxed max-w-2xl mx-auto">
-            The Institute of Policy and Law Reform is dedicated to advancing education 
-            through innovative research, publications, and professional development programs.
+            The Institute of Policy and Law Reform (IPLR) is a legal and policy research institute based in Lahore, working on environmental law, textile waste and human rights. We analyse Pakistani and international laws and regulations, identify the gaps in how they are applied, and publish research and policy recommendations. Alongside our research, we run training programmes and fellowships, including our annual Environmental Boot Camp, and work to make legal knowledge accessible to students, professionals and communities across Pakistan.
+
           </p>
         </div>
 
@@ -123,12 +123,7 @@ const AboutSection = () => {
               Our Mission
             </h3>
             <p className="font-body text-foreground/80 leading-relaxed">
-              We strive to bridge the gap between academic research and practical application, 
-              fostering innovation in educational methodologies and professional development practices.
-            </p>
-            <p className="font-body text-foreground/80 leading-relaxed">
-              Our interdisciplinary approach brings together experts from various fields to address 
-              the evolving challenges in modern education and workplace learning.
+              We strive to bridge the gap between law and the people it is meant to serve, by turning complex environmental and human rights frameworks into practical solutions for Pakistan.
             </p>
           </div>
         </div>
