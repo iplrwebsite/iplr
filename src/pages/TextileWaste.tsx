@@ -1,6 +1,32 @@
 import { Link } from "react-router-dom";
+import { useEffect, useState } " from "react";
+import { supabase } from "@/integreations/supabase/client";
 
 const TextileWaste = () => {
+    const [videos, setVideos] = useState<{
+    id: string;
+    title: string | null;
+    file_url: string;
+    description: string | null;
+}[]>([]);
+  useEffect(() => {
+    const fetchVideos = async () => {
+      const { data, error } = await supabase
+        .from("media_uploads")
+        .select("id, title, file_url, description")
+        .eq("file_type", "video_file")
+        .ilike("title", "Textile Waste%");
+
+      if (error) {
+        console.error("Failed to load textile waste videos:", error);
+        return;
+      }
+
+      setVideos(data || []);
+    };
+
+    fetchVideos();
+  }, []);
   return (
     <div className="min-h-screen bg-background text-foreground">
       <main className="container mx-auto max-w-5xl px-6 py-16">
@@ -84,9 +110,36 @@ const TextileWaste = () => {
             Watch
           </h2>
 
+        {videos.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {videos.map((video) => (
+              <div key={video.id} className="space-y-3">
+                <video
+                  controls
+                  preload="metadata"
+                  className="w-full rounded-lg"
+                  src={video.file_url}
+                >
+                  Your browser does not support video playback.
+                </video>
+        
+                <h3 className="text-xl font-semibold">
+                  {video.title || "Textile Waste Research"}
+                </h3>
+        
+                {video.description && (
+                  <p className="text-muted-foreground">
+                    {video.description}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        ) : (
           <p className="font-body text-muted-foreground">
             Textile waste research videos will be featured here.
           </p>
+        )}
         </section>
       </main>
     </div>
