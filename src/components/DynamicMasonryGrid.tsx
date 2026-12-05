@@ -244,7 +244,22 @@ const DynamicMasonryGrid = () => {
     }
   };
 
-  const filteredItems = contentItems.filter(item => 
+  const textileWasteItem: ContentItem = {
+    id: "textile-waste-research",
+    type: "research",
+    title: "Textile Waste in Pakistan: Our Current Research",
+    description: "Explore IPLR's research into textile waste, environmental governance, and the legal challenges of the global clothing trade.",
+    author: "IPLR",
+    date: "2026",
+    readTime: "Read Research",
+    category: "Textile Waste",
+    thumbnail: "/placeholder.svg",
+    featured: true,
+    size: "medium",
+    external_url: "/textile-waste"
+  };
+
+  const filteredItems = [textileWasteItem, ...contentItems].filter(item => 
     activeFilter === "all" || 
     (activeFilter === "articles" && item.type === "article") ||
     (activeFilter === "research" && item.type === "research") ||
@@ -276,6 +291,10 @@ const DynamicMasonryGrid = () => {
   };
 
   const handleItemClick = (item: ContentItem) => {
+    if (item.id === "textile-waste-research") {
+      window.location.href = "/textile-waste";
+      return;
+    }
     if (item.type === "video") {
       if (item.file_type === "video_file") {
         // For video files, open the video URL
@@ -329,7 +348,7 @@ const DynamicMasonryGrid = () => {
     );
   }
 
-  if (contentItems.length === 0) {
+  if (contentItems.length === 0 && filteredItems.length === 0) {
     return (
       <section className="py-16 px-6 bg-background">
         <div className="container mx-auto max-w-7xl">
