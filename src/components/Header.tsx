@@ -12,7 +12,14 @@ const Header = () => {
   const navItems = [
     { name: "HOME", href: "#home" },
     { name: "ARTICLES", href: "#articles" },
-    { name: "RESEARCH", href: "#research" },
+    { 
+      name: "RESEARCH",
+      href: "#research",
+      submenu: [
+        { name: "Research Overview", href: "#research" },
+        { name: "Textile Waste", href: "/textile-waste" }
+      ]
+    },
     { name: "WORKSHOPS & TRAININGS", href: "#workshops" },
     { 
       name: "DEPARTMENTS", 
@@ -120,12 +127,16 @@ const Header = () => {
                           onClick={(e) => {
                             e.preventDefault();
                             setActiveDropdown(null);
-                            const element = document.querySelector(subItem.href);
-                            if (element) {
-                              element.scrollIntoView({
-                                behavior: 'smooth',
-                                block: 'start'
-                              });
+                            if (subItem.href.startsWith('/')) {
+                              window.location.href = subItem.href;
+                            } else {
+                              const element = document.querySelector(subItem.href);
+                              if (element) {
+                                element.scrollIntoView({
+                                  behavior: 'smooth',
+                                  block: 'start'
+                                });
+                              }
                             }
                           }}
                           className="block px-4 py-3 text-sm font-body text-foreground hover:bg-muted/30 transition-colors duration-200"
@@ -174,12 +185,16 @@ const Header = () => {
                               onClick={(e) => {
                                 e.preventDefault();
                                 setIsMenuOpen(false);
-                                const element = document.querySelector(subItem.href);
-                                if (element) {
-                                  element.scrollIntoView({
-                                    behavior: 'smooth',
-                                    block: 'start'
-                                  });
+                                if (subItem.href.startsWith('/')) {
+                                  window.location.href = subItem.href;
+                                } else {
+                                  const element = document.querySelector(subItem.href);
+                                  if (element) {
+                                    element.scrollIntoView({
+                                      behavior: 'smooth',
+                                      block: 'start'
+                                    });
+                                  }
                                 }
                               }}
                             >
