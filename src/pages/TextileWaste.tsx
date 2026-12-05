@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import { useEffect, useState } " from "react";
-import { supabase } from "@/integreations/supabase/client";
+import { useEffect, useState } from "react";
+import { supabase } from "@/integrations/supabase/client";
 
 const TextileWaste = () => {
     const [videos, setVideos] = useState<{
