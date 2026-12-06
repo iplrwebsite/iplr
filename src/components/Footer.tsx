@@ -13,7 +13,7 @@ const Footer = () => {
             <div>
               <h3 className="text-lg sm:text-xl font-academic font-bold mb-2">IPLR</h3>
               <p className="text-xs sm:text-sm font-body opacity-80 leading-relaxed">
-                Institute of Policy and Law Reforms - Advancing policy research, legal analysis, and institutional reform through innovative research and publications.
+                Institute of Policy and Law Reform - Advancing policy research, legal analysis, and institutional reform through innovative research and publications.
               </p>
             </div>
             <div className="flex space-x-3 sm:space-x-4">
@@ -65,11 +65,12 @@ const Footer = () => {
                 "Policy Analysis", 
                 "Constitutional Law",
                 "Administrative Law",
-                "Reform Studies"
+                "Reform Studies",
+                "Textile Waste"
               ].map((area) => (
                 <a
                   key={area}
-                  href="#"
+                  href={area === "Textile Waste" ? "/textile-waste" : "#"}
                   className="text-xs sm:text-sm font-body opacity-80 hover:opacity-100 transition-opacity duration-200 hover:underline touch-target"
                 >
                   {area}
@@ -116,7 +117,7 @@ const Footer = () => {
 
         <div className="flex flex-col sm:flex-row justify-between items-center space-y-3 sm:space-y-4 md:space-y-0">
           <p className="text-xs sm:text-sm font-body opacity-60 text-center sm:text-left">
-            © 2024 Institute of Policy and Law Reforms. All rights reserved.
+            © 2026 Institute of Policy and Law Reform. All rights reserved.
           </p>
           <div className="flex flex-wrap justify-center sm:justify-end gap-3 sm:gap-6">
             {["Privacy Policy", "Terms of Service", "Academic Standards"].map((link) => (

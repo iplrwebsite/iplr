@@ -31,7 +31,7 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <h4 className="font-body font-semibold text-foreground mb-1">Email</h4>
-                  <p className="font-body text-muted-foreground">iplreform@gmail.com</p>
+                  <p className="font-body text-muted-foreground">info@iplr.pk</p>
                 </div>
               </div>
 
