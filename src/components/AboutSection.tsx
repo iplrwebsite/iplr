@@ -150,7 +150,7 @@ const AboutSection = () => {
                 
                 <div className="flex-1 text-center">
                   <p className="font-body text-foreground/80 leading-relaxed max-w-4xl mx-auto">
-                    {foundersMessage.message}
+                    {foundersMessage.message.replace(/\b2021\b/g, "2019")}
                   </p>
                 </div>
               </div>
