@@ -3,17 +3,37 @@ import { Link } from "react-router-dom";
 const TextileWaste = () => {
     
   const videos = [
-    "WhatsApp Video 2026-12-03 at 4.49.34 PM.mp4",
-    "WhatsApp Video 2026-12-03 at 4.49.35 PM (1).mp4",
-    "WhatsApp Video 2026-12-03 at 4.49.35 PM (2).mp4",
-    "WhatsApp Video 2026-12-03 at 4.49.35 PM.mp4",
-    "WhatsApp Video 2026-12-03 at 4.49.36 PM.mp4",
-  ].map((filename, index) => ({
-    id: `textile-video-${index + 1}`,
-    title: `Textile Waste — Video ${index + 1}`,
-    file_url: `/TextileWasteVideos/${encodeURIComponent(filename)}`,
-    description: null as string | null,
-  }));
+    {
+      id: "textile-video-1",
+      title: "Lead It Where You Live - IPLR Leadership Initiative",
+      file_url: "/TextileWasteVideos/WhatsApp Video 2026-12-03 at 4.49.34 PM.mp4",
+      description: "Introducing IPLR's youth leadership initiative and encouraging young people to take action in their communities."
+    },
+    {
+      id: "textile-video-2",
+      title: "Rethinking Clothing Waste - Community Workshop",
+      file_url: "/TextileWasteVideos/WhatsApp Video 2026-12-03 at 4.49.35 PM (1).mp4",
+      description: "A collaborative workshop exploring clothing reuse, sustainable consumption and practical approaches to textile waste."
+    },
+    {
+      id: "textile-video-3",
+      title: "IPLR × University of Exeter - Environmental Justice Dialogue",
+      file_url: "/TextileWasteVideos/WhatsApp Video 2026-12-03 at 4.49.35 PM (2).mp4",
+      description: "Highlights of IPLR's international academic engagement on environmental justice with the University of Exeter."
+    },
+    {
+      id: "textile-video-4",
+      title: "The Hidden Environmental Cost of Fast Fashion",
+      file_url: "/TextileWasteVideos/WhatsApp Video 2026-12-03 at 4.49.35 PM.mp4",
+      description: "Exploring how fast fashion contributes to textile waste, water pollution and environmental pressures in Pakistan."
+    },
+    {
+      id: "textile-video-5",
+      title: "Reuse, Recycle, Repair - IPLR at LSPRI",
+      file_url: "/TextileWasteVideos/WhatsApp Video 2026-12-03 at 4.49.36 PM.mp4",
+      description: "Highlights from an IPLR sustainability session on responsible clothing consumption, reuse and repair."
+    }
+  ];
 
   return (
     <div className="min-h-screen bg-background text-foreground">
