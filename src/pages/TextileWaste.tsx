@@ -1,32 +1,20 @@
 import { Link } from "react-router-dom";
-import { useEffect, useState } from "react";
-import { supabase } from "@/integrations/supabase/client";
 
 const TextileWaste = () => {
-    const [videos, setVideos] = useState<{
-    id: string;
-    title: string | null;
-    file_url: string;
-    description: string | null;
-}[]>([]);
-  useEffect(() => {
-    const fetchVideos = async () => {
-      const { data, error } = await supabase
-        .from("media_uploads")
-        .select("id, title, file_url, description")
-        .eq("file_type", "video_file")
-        .ilike("title", "Textile Waste%");
+    
+  const videos = [
+    "WhatsApp Video 2026-12-03 at 4.49.34 PM.mp4",
+    "WhatsApp Video 2026-12-03 at 4.49.35 PM (1).mp4",
+    "WhatsApp Video 2026-12-03 at 4.49.35 PM (2).mp4",
+    "WhatsApp Video 2026-12-03 at 4.49.35 PM.mp4",
+    "WhatsApp Video 2026-12-03 at 4.49.36 PM.mp4",
+  ].map((filename, index) => ({
+    id: `textile-video-${index + 1}`,
+    title: `Textile Waste — Video ${index + 1}`,
+    file_url: `/TextileWasteVideos/${encodeURIComponent(filename)}`,
+    description: null as string | null,
+  }));
 
-      if (error) {
-        console.error("Failed to load textile waste videos:", error);
-        return;
-      }
-
-      setVideos(data || []);
-    };
-
-    fetchVideos();
-  }, []);
   return (
     <div className="min-h-screen bg-background text-foreground">
       <main className="container mx-auto max-w-5xl px-6 py-16">
